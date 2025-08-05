@@ -1,0 +1,75 @@
+<section class="form-section">
+    <h2>Submit Quota Request</h2>
+    <form id="quotaRequestForm">
+        <label for="customerName">Customer Name:</label>
+        <input type="text" id="customerName" required>
+
+        <label for="icmTicketNumber">IcM Ticket Number:</label>
+        <input type="text" id="icmTicketNumber" required>
+
+        <label for="issueDescription">Issue Description:</label>
+        <textarea id="issueDescription" required></textarea>
+
+        <label for="region">Region:</label>
+        <input type="text" id="region" required>
+
+        <label for="subscriptionId">Subscription ID:</label>
+        <input type="text" id="subscriptionId" required>
+
+        <label for="operatingSystem">Operating System:</label>
+        <select id="operatingSystem">
+            <option value="Windows">Windows</option>
+            <option value="Linux">Linux</option>
+        </select>
+
+        <label for="skuSize">SKU and Size of VM:</label>
+        <input type="text" id="skuSize" required>
+
+        <label for="instanceCount">Number of Instances:</label>
+        <input type="number" id="instanceCount" required>
+
+        <label for="zoneRedundancy">Zone Redundancy Required:</label>
+        <select id="zoneRedundancy">
+            <option value="Yes">Yes</option>
+            <option value="No">No</option>
+        </select>
+
+        <label for="attachments">Attachments:</label>
+        <input type="file" id="attachments" multiple>
+
+        <button type="submit">Submit Request</button>
+    </form>
+</section>
+
+<section class="table-section">
+    <h2>Request Tracking</h2>
+    <table id="requestTable">
+        <thead>
+            <tr>
+                <th>Request Date</th>
+                <th>Customer Name</th>
+                <th>IcM Ticket Number</th>
+                <th>Status</th>
+                <th>Actions</th>
+            </tr>
+        </thead>
+        <tbody>
+            <!-- Rows will be populated dynamically -->
+        </tbody>
+    </table>
+</section>
+
+<section class="log-section">
+    <h2>Communication Log</h2>
+    <textarea id="communicationLog" placeholder="Log communications here..."></textarea>
+    <button id="saveLog">Save Log</button>
+</section>
+
+<label for="status">Update Status:</label>
+<select id="status">
+    <option value="Pending">Pending</option>
+    <option value="In Progress">In Progress</option>
+    <option value="Completed">Completed</option>
+</select>
+<button id="updateStatus">Update Status</button>
+
